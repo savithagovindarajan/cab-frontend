@@ -1,0 +1,48 @@
+/* Full-page center */
+.page-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Title gradient (pretty but readable) */
+.auth-title {
+  background: linear-gradient(45deg, #ffd65b, #ff6b6b, #6c5ce7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Make buttons fill evenly and not overlap */
+.btn-group.w-100 .btn {
+  flex: 1 1 0;
+  padding: 10px 0;
+}
+
+/* Inputs look neat */
+.auth-card .form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+/* Primary action */
+.auth-card .btn-primary {
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Optional: light link */
+.link-lightish {
+  color: #e2e8f0 !important;
+}
